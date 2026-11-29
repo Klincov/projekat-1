@@ -27,7 +27,7 @@ export interface Fountain {
 
   // Neutralni kodovi - prevode se pri prikazu
   status?: "active" | "no_water";
-  waterStatus?: "potable" | "no_water";
+  waterStatus?: "potable" | "not_potable" | "no_water";
   profile?: FountainProfile;
 }
 
@@ -339,8 +339,8 @@ const fountainData: Fountain[] = [
       sr: "Česma na raskrsnici Starog šora i Kralja Aleksandra Karađorđevića (B-39)",
       en: "Fountain at the intersection of Stari Šor and Kralja Aleksandra Karađorđevića Street (B-39)",
     },
-    latitude: 44.9720975,
-    longitude: 19.6312782,
+    latitude: 44.970569,
+    longitude: 19.630976,
     coverImage: "/images/IMG_0722.jpeg",
     description: PLACEHOLDER_HISTORY,
     shortDescription: {
@@ -381,7 +381,7 @@ const fountainData: Fountain[] = [
       en: "Public fountain in the center of Mačvanska Mitrovica",
     },
     status: "active",
-    waterStatus: "potable",
+    waterStatus: "not_potable",
   },
   {
     id: 20,

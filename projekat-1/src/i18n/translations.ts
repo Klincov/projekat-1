@@ -75,6 +75,7 @@ export const translations: Record<Language, Record<string, string>> = {
     "status.active": "aktivna",
     "status.no_water": "nema vode",
     "water.potable": "Voda je ispravna za piće",
+    "water.not_potable": "Voda nije za piće",
     "water.no_water": "Nema vode",
     "water.unknown": "Status vode nije naveden",
 
