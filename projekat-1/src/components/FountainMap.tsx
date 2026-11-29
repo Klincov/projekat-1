@@ -181,7 +181,7 @@ export default function FountainMap() {
                   )}
 
                   <p className="text-sm text-gray-600">
-                    {t(`water.${fountain.waterStatus ?? "unknown"}`)}
+                    {fountain.status === "active" ? t(`water.${fountain.waterStatus ?? "unknown"}`) : ""}
                   </p>
                 </div>
               </Popup>

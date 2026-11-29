@@ -249,9 +249,9 @@ export default function FountainModal({
                 </p>
                 {fountain.waterStatus && (
                   <p className="mb-4">
-                    {fountain.waterStatus === "potable"
+                    {fountain.status ==="active" ?( fountain.waterStatus === "potable"
                       ? t("water.potable")
-                      : t("water.no_water")}
+                      : t("water.not_potable")): ""}
                   </p>
                 )}
 
